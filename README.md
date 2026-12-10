@@ -292,10 +292,6 @@ rclone purge r2:cti-public/cxe2stix-helper-github-action-output/cpe && \
 rclone purge r2:cti-public/cxe2stix-helper-github-action-output/cve
 ```
 
-## Support
-
-[Minimal support provided via the DOGESEC community](https://community.dogesec.com/).
-
 ## License
 
 [Apache 2.0](/LICENSE).
